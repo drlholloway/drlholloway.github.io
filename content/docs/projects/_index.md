@@ -1,9 +1,9 @@
 ---
 title: "Projects"
-description: "Things Lane Holloway has built: Cryptid Effects pedals, Tayda UV artwork prep, Sightings for the DCA75, Fretman for the fretboard, Akashic, a PCB library, Fast Lane for GitHub chores, and Ley Lines, a map of pedal lineage."
+description: "Things Lane Holloway has built: Cryptid Effects pedals, Tayda UV artwork prep, Sightings for the DCA75, Fretman, Akashic, Fast Lane, Ley Lines, sch2kicad, the Geas task manager, and Hangar 18 for OBD-II logging."
 summary: "Things I've built, mostly for the electronics bench."
 date: 2026-09-06T09:00:00-05:00
-lastmod: 2026-10-25T00:00:00-05:00
+lastmod: 2026-12-09T00:00:00-06:00
 draft: false
 menu:
   docs:
@@ -33,4 +33,8 @@ repetitive, mechanical work like merging dependency bumps and fixing broken CI.
 It watches my GitHub repos and hands that routine maintenance to Claude Code,
 asking me only when a decision is mine.
 **Ley Lines** maps guitar-pedal lineage: which circuits came from which, and
-the circuit blocks they share.
+the circuit blocks they share. **sch2kicad** turns a schematic image or a
+pedal build document into a KiCad schematic checked pin for pin against the
+drawing. **Geas** is a task manager that syncs through a private GitHub repo
+instead of a hosted service. **Hangar 18** records what a car reports over a
+Bluetooth OBD-II adapter and keeps it as a plain log to chart and analyze.

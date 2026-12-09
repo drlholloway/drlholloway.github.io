@@ -3,7 +3,7 @@ title: "Fast Lane"
 description: "A Go TUI that watches your GitHub repositories and hands routine maintenance, like PR reviews, CI fixes, Dependabot bumps, review requests and mentions, to Claude Code sessions."
 summary: "GitHub maintenance on autopilot, with you in the loop."
 date: 2026-10-21T09:00:00-05:00
-lastmod: 2026-10-21T09:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "fast-lane"
 menu:
@@ -19,7 +19,7 @@ seo:
   noindex: false # false (default) or true
 ---
 
-**Source:** [github.com/drlholloway/fast-lane](https://github.com/drlholloway/fast-lane) (Go, PolyForm Shield) · **Docs:** [the wiki](https://github.com/drlholloway/fast-lane/wiki)
+**Source:** [github.com/drlholloway/fast-lane](https://github.com/drlholloway/fast-lane) (Go, AGPL-3.0) · **Docs:** [the wiki](https://github.com/drlholloway/fast-lane/wiki)
 
 ## Why
 

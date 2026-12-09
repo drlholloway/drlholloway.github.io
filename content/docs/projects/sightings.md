@@ -3,7 +3,7 @@ title: "Sightings"
 description: "Sightings is a Flutter workbench for the Peak Atlas DCA75 semiconductor analyser: identify tests, curve sweeps, and a local database for comparing and binning parts."
 summary: "A DCA75 workbench for macOS, Linux, and Android."
 date: 2026-09-06T09:00:00-05:00
-lastmod: 2026-09-06T09:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "sightings"
 menu:
@@ -19,7 +19,7 @@ seo:
   noindex: false # false (default) or true
 ---
 
-**Source:** [github.com/drlholloway/sightings](https://github.com/drlholloway/sightings) (Flutter and Dart, PolyForm Shield)
+**Source:** [github.com/drlholloway/sightings](https://github.com/drlholloway/sightings) (Flutter and Dart, AGPL-3.0)
 
 **Platforms:** macOS, Linux, Android (USB host / OTG).
 

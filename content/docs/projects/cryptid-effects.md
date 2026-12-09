@@ -3,7 +3,7 @@ title: "Cryptid Effects"
 description: "Cryptid Effects is Lane Holloway's guitar pedal company: hand-wired guitar and bass effects inspired by legends and lore, designed, tested, and assembled outside Austin, Texas."
 summary: "Hand-wired guitar and bass pedals inspired by legends and lore."
 date: 2026-09-18T00:00:00-05:00
-lastmod: 2026-09-18T00:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "cryptid-effects"
 menu:
@@ -63,3 +63,10 @@ The bench tools on this page grew out of building these. The
 artwork, [Sightings](/docs/projects/sightings/) matches and bins the
 transistors, and [Akashic](/docs/projects/akashic/) lives at a Cryptid Effects
 subdomain because the research for new circuits starts there.
+[sch2kicad](/docs/projects/sch2kicad/) redraws the schematics I find there in
+KiCad.
+
+The PCB and faceplate layouts I've made for other designers' circuits, from
+the Hodag to the Fresno Nightcrawler, are shared in
+[guitar-effects-layouts](https://github.com/drlholloway/guitar-effects-layouts),
+each with a wiki page holding its schematic, BOM and build notes.

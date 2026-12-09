@@ -3,7 +3,7 @@ title: "Tayda UV Artwork Processor"
 description: "A Go TUI and CLI that validates guitar pedal enclosure artwork and produces print-ready PDFs for the Tayda UV printing service, one artboard per side."
 summary: "From image file to prepared PDF for Tayda UV printing."
 date: 2026-09-06T09:00:00-05:00
-lastmod: 2026-09-06T09:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "tayda-uv"
 menu:
@@ -19,7 +19,7 @@ seo:
   noindex: false # false (default) or true
 ---
 
-**Source:** [github.com/drlholloway/tayda-uv-artwork-processor](https://github.com/drlholloway/tayda-uv-artwork-processor) (Go, MIT)
+**Source:** [github.com/drlholloway/tayda-uv-artwork-processor](https://github.com/drlholloway/tayda-uv-artwork-processor) (Go, AGPL-3.0)
 
 ## Why
 

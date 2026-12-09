@@ -3,7 +3,7 @@ title: "Ley Lines"
 description: "Ley Lines is a browsable map of guitar-pedal lineage: which circuits came from which, and the circuit blocks, like tone stacks and clipping stages, that they share."
 summary: "A map of which guitar pedals came from which."
 date: 2026-10-25T09:00:00-05:00
-lastmod: 2026-10-25T09:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "ley-lines"
 menu:
@@ -20,6 +20,8 @@ seo:
 ---
 
 **Live:** [leylines.cryptideffects.com](https://leylines.cryptideffects.com)
+
+**Corrections and suggestions:** [github.com/drlholloway/ley-lines](https://github.com/drlholloway/ley-lines)
 
 **Platforms:** a static web app that runs in any modern browser.
 

@@ -3,7 +3,7 @@ title: "Akashic"
 description: "Akashic is a searchable reference library of DIY guitar-pedal circuits, built from the build documents that PCB vendors publish, with parsed parts lists you can search across every vendor."
 summary: "A cross-vendor library of DIY guitar-pedal PCBs and their parts lists."
 date: 2026-09-18T00:00:00-05:00
-lastmod: 2026-09-18T00:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "akashic"
 menu:
@@ -21,7 +21,7 @@ seo:
 
 **Live:** [akashic.cryptideffects.com](https://akashic.cryptideffects.com)
 
-**Source:** [github.com/drlholloway/akashic](https://github.com/drlholloway/akashic) (Python and SvelteKit, PolyForm Shield)
+**Source:** [github.com/drlholloway/akashic](https://github.com/drlholloway/akashic) (Python and SvelteKit, AGPL-3.0)
 
 **Platforms:** a static, offline-capable web app that installs as a PWA on
 macOS, Linux, Android, and iOS.

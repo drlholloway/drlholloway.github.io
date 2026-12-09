@@ -3,7 +3,7 @@ title: "Fretman"
 description: "Fretman is a Flutter app for learning the notes and chords on a guitar or bass fretboard through quick drills and a guided learning path. iOS, Android, macOS, and Linux."
 summary: "Learn the fretboard through quick drills and a guided path."
 date: 2026-09-18T00:00:00-05:00
-lastmod: 2026-09-18T00:00:00-05:00
+lastmod: 2026-12-09T09:00:00-06:00
 draft: false
 slug: "fretman"
 menu:
@@ -19,7 +19,7 @@ seo:
   noindex: false # false (default) or true
 ---
 
-**Source:** [github.com/drlholloway/fretboardtrainer](https://github.com/drlholloway/fretboardtrainer) (Flutter and Dart, PolyForm Shield)
+**Source:** [github.com/drlholloway/fretboardtrainer](https://github.com/drlholloway/fretboardtrainer) (Flutter and Dart, AGPL-3.0)
 
 **Platforms:** iOS, Android, macOS, Linux. Builds are on the
 [Releases page](https://github.com/drlholloway/fretboardtrainer/releases), and
